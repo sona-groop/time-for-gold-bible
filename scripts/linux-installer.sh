@@ -9,9 +9,9 @@
 # it the right way: with Nix on Sona and NixOS, with the app's own install script, as a ready-made
 # program, as a GJS (GTK) app, or as a Python GTK app.
 set -euo pipefail
-APP=lamp-bible
+APP=time-for-gold-bible
 NAME="Time For Gold Bible"
-REPOS="sona-groop/lamp-bible carol-weeks/lamp-bible jhdrummer3/lamp-bible jhdrummer3/lamp-bible-carol"
+REPOS="sona-groop/time-for-gold-bible carol-weeks/time-for-gold-bible jhdrummer3/time-for-gold-bible jhdrummer3/time-for-gold-bible-carol"
 DATA=${XDG_DATA_HOME:-$HOME/.local/share}
 BIN=$HOME/.local/bin
 say() { printf '%s\n' "$*"; }
